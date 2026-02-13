@@ -1,0 +1,29 @@
+<<<<<<< HEAD
+{
+  "name": "tensorflow-game",
+  "version": "1.0.0",
+  "description": "Hand gesture game using TensorFlow.js",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve .",
+    "build": "mkdir -p public && cp index.html style.css game.js handTracking.js public/"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
+=======
+{
+  "name": "tensorflow-game",
+  "version": "1.0.0",
+  "description": "Hand gesture game using TensorFlow.js",
+  "scripts": {
+    "dev": "serve .",
+    "start": "serve .",
+    "build": "echo 'No build step required'"
+  },
+  "dependencies": {
+    "serve": "^14.2.4"
+  }
+}
+>>>>>>> f48048b4ef3ccc375fed32cff401838928f1ae17
